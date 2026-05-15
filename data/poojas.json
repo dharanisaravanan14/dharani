@@ -1,0 +1,352 @@
+[
+  {
+    "category": "career & business",
+    "poojas": [
+      {
+        "pooja_name": "Ganapathi Homam",
+        "problem_addressed": "Obstacles in career or new ventures",
+        "benefits": ["Removes obstacles", "Ensures success", "Improves focus"],
+        "procedure_summary": "Homam with offerings dedicated to Lord Ganesha, reciting his mantras.",
+        "required_samagri": ["Durva grass", "Red flowers", "Modak", "Coconut"],
+        "associated_deity": "Lord Ganesha",
+        "scriptural_reference": "Ganesha Purana",
+        "astrological_context": "Good on Wednesday"
+      },
+      {
+        "pooja_name": "Navagraha Pooja",
+        "problem_addressed": "Planetary influences affecting professional life",
+        "benefits": ["Balances planetary energies", "Improves career growth"],
+        "procedure_summary": "Prayer to nine planets with grains and flowers.",
+        "required_samagri": ["Nine grains", "Flowers", "Fruits"],
+        "associated_deity": "Navagrahas",
+        "scriptural_reference": "Brihat Parashara Hora Shastra",
+        "astrological_context": "Any auspicious morning"
+      },
+      {
+        "pooja_name": "Saraswati Pooja",
+        "problem_addressed": "Need for wisdom and creativity",
+        "benefits": ["Enhances wisdom", "Boosts creative skills"],
+        "procedure_summary": "Worship of Saraswati with books and veena offerings.",
+        "required_samagri": ["White flowers", "Books", "Lamp"],
+        "associated_deity": "Goddess Saraswati",
+        "scriptural_reference": "Saraswati Stotra",
+        "astrological_context": "Vasant Panchami"
+      },
+      {
+        "pooja_name": "Lakshmi Kubera Pooja",
+        "problem_addressed": "Financial stability in business",
+        "benefits": ["Attracts wealth", "Improves business stability"],
+        "procedure_summary": "Invoke Lakshmi and Kubera with floral offerings.",
+        "required_samagri": ["Coins", "Lotus", "Rice"],
+        "associated_deity": "Goddess Lakshmi & Lord Kubera",
+        "scriptural_reference": "Sri Sukta",
+        "astrological_context": "Friday morning"
+      },
+      {
+        "pooja_name": "Dhanvantari Homam",
+        "problem_addressed": "Health impacting work performance",
+        "benefits": ["Improves health", "Brings vitality"],
+        "procedure_summary": "Offer herbs and milk with chants to Dhanvantari.",
+        "required_samagri": ["Milk", "Herbs", "Flowers"],
+        "associated_deity": "Lord Dhanvantari",
+        "scriptural_reference": "Atharva Veda",
+        "astrological_context": "Thursday morning"
+      },
+      {
+        "pooja_name": "Ayudha Pooja",
+        "problem_addressed": "Blessings for tools and work instruments",
+        "benefits": ["Ensures success of tools", "Removes obstacles"],
+        "procedure_summary": "Worship of tools, books, and instruments.",
+        "required_samagri": ["Flowers", "Fruits", "Lamp"],
+        "associated_deity": "Goddess Saraswati",
+        "scriptural_reference": "Skanda Purana",
+        "astrological_context": "Navaratri day"
+      },
+      {
+        "pooja_name": "Vishnu Sahasranama Archana",
+        "problem_addressed": "General lack of motivation or direction",
+        "benefits": ["Clarity", "Peace", "Divine guidance"],
+        "procedure_summary": "Recite Vishnu Sahasranama with offerings.",
+        "required_samagri": ["Flowers", "Lamp", "Incense"],
+        "associated_deity": "Lord Vishnu",
+        "scriptural_reference": "Mahabharata",
+        "astrological_context": "Any auspicious day"
+      }
+    ]
+  },
+  {
+    "category": "health & longevity",
+    "poojas": [
+      {
+        "pooja_name": "Maha Mrityunjaya Homam",
+        "problem_addressed": "Severe health issues",
+        "benefits": ["Longevity", "Healing", "Protection"],
+        "procedure_summary": "Homam with mantra recitation for Shiva’s blessings.",
+        "required_samagri": ["Ghee", "Bilva leaves", "Milk"],
+        "associated_deity": "Lord Shiva",
+        "scriptural_reference": "Rig Veda",
+        "astrological_context": "Monday morning"
+      },
+      {
+        "pooja_name": "Dhanvantari Pooja",
+        "problem_addressed": "Chronic health conditions",
+        "benefits": ["Improved health", "Reduced illness"],
+        "procedure_summary": "Prayer offerings with herbal items.",
+        "required_samagri": ["Herbs", "Milk", "Honey"],
+        "associated_deity": "Lord Dhanvantari",
+        "scriptural_reference": "Atharva Veda",
+        "astrological_context": "Thursday"
+      },
+      {
+        "pooja_name": "Ayush Homam",
+        "problem_addressed": "Weak immune system",
+        "benefits": ["Boosts immunity", "Promotes longevity"],
+        "procedure_summary": "Perform homam with health-specific herbs.",
+        "required_samagri": ["Herbs", "Ghee", "Milk"],
+        "associated_deity": "Lord Dhanvantari",
+        "scriptural_reference": "Atharva Veda",
+        "astrological_context": "Any auspicious morning"
+      },
+      {
+        "pooja_name": "Pratyangira Devi Homam",
+        "problem_addressed": "Severe negative energies affecting health",
+        "benefits": ["Removes deep malefic energies", "Protects health"],
+        "procedure_summary": "Perform homam to Pratyangira Devi with chants.",
+        "required_samagri": ["Ghee", "Herbs", "Camphor"],
+        "associated_deity": "Pratyangira Devi",
+        "scriptural_reference": "Shiva Purana",
+        "astrological_context": "Full moon"
+      },
+      {
+        "pooja_name": "Hanuman Chalisa Pooja",
+        "problem_addressed": "Fear and weakness",
+        "benefits": ["Strength", "Protection", "Courage"],
+        "procedure_summary": "Recite Hanuman Chalisa with flower offerings.",
+        "required_samagri": ["Flowers", "Fruits", "Incense"],
+        "associated_deity": "Lord Hanuman",
+        "scriptural_reference": "Hanuman Chalisa",
+        "astrological_context": "Tuesday"
+      },
+      {
+        "pooja_name": "Rudrabhishekam",
+        "problem_addressed": "Mental and physical stress",
+        "benefits": ["Peace", "Healing", "Spiritual cleansing"],
+        "procedure_summary": "Abhishekam to Shiva with milk and water.",
+        "required_samagri": ["Milk", "Bilva leaves", "Water"],
+        "associated_deity": "Lord Shiva",
+        "scriptural_reference": "Shiva Purana",
+        "astrological_context": "Monday"
+      },
+      {
+        "pooja_name": "Navagraha Shanti Pooja",
+        "problem_addressed": "Health problems from planetary doshas",
+        "benefits": ["Balances grahas", "Improves health"],
+        "procedure_summary": "Prayer to Navagrahas with offerings.",
+        "required_samagri": ["Flowers", "Fruits"],
+        "associated_deity": "Navagrahas",
+        "scriptural_reference": "Brihat Parashara Hora Shastra",
+        "astrological_context": "Any auspicious morning"
+      }
+    ]
+  },
+  {
+    "category": "marriage & relationships",
+    "poojas": [
+      {
+        "pooja_name": "Parvati Kalyanam",
+        "problem_addressed": "Delay or obstacles in marriage",
+        "benefits": ["Removes delays", "Blesses marital harmony"],
+        "procedure_summary": "Ritual reenactment of divine union of Shiva and Parvati.",
+        "required_samagri": ["Turmeric", "Flowers", "Rice"],
+        "associated_deity": "Lord Shiva & Goddess Parvati",
+        "scriptural_reference": "Shiva Purana",
+        "astrological_context": "Friday morning"
+      },
+      {
+        "pooja_name": "Kalyana Gopala Pooja",
+        "problem_addressed": "Seeking suitable marriage partner",
+        "benefits": ["Attracts suitable alliance", "Ensures marriage success"],
+        "procedure_summary": "Invoke Kalyana Gopala with offerings.",
+        "required_samagri": ["Fruits", "Flowers", "Lamp"],
+        "associated_deity": "Lord Krishna",
+        "scriptural_reference": "Vishnu Purana",
+        "astrological_context": "Sunday"
+      },
+      {
+        "pooja_name": "Uma Maheshwara Pooja",
+        "problem_addressed": "Family disagreements in marriage",
+        "benefits": ["Removes conflicts", "Blesses couples"],
+        "procedure_summary": "Worship Shiva & Parvati with floral offerings.",
+        "required_samagri": ["Flowers", "Incense", "Coconut"],
+        "associated_deity": "Lord Shiva & Goddess Parvati",
+        "scriptural_reference": "Shiva Purana",
+        "astrological_context": "Any auspicious day"
+      },
+      {
+        "pooja_name": "Mangala Gauri Pooja",
+        "problem_addressed": "Delays in wedlock",
+        "benefits": ["Removes marital delays", "Enhances marital luck"],
+        "procedure_summary": "Offer prayers to Gauri with fruits and flowers.",
+        "required_samagri": ["Flowers", "Green coconut"],
+        "associated_deity": "Goddess Gauri",
+        "scriptural_reference": "Devi Mahatmya",
+        "astrological_context": "Tuesday"
+      },
+      {
+        "pooja_name": "Shiva Parvati Abhishekam",
+        "problem_addressed": "Relationship disharmony",
+        "benefits": ["Promotes harmony", "Strengthens relationships"],
+        "procedure_summary": "Abhishekam to Shiva & Parvati idols with milk and water.",
+        "required_samagri": ["Milk", "Water", "Flowers"],
+        "associated_deity": "Lord Shiva & Goddess Parvati",
+        "scriptural_reference": "Shiva Purana",
+        "astrological_context": "Monday"
+      }
+    ]
+  },
+  {
+    "category": "finance & prosperity",
+    "poojas": [
+      {
+        "pooja_name": "Lakshmi Pooja",
+        "problem_addressed": "Financial struggles, lack of wealth, business growth",
+        "benefits": ["Attracts wealth", "Ensures prosperity", "Brings financial stability"],
+        "procedure_summary": "Offer prayers to Goddess Lakshmi with flowers, incense, fruits, and chant Lakshmi mantras.",
+        "required_samagri": ["Flowers", "Fruits", "Ghee lamp", "Incense", "Coins or rice"],
+        "associated_deity": "Goddess Lakshmi",
+        "scriptural_reference": "Padma Purana, Lakshmi Stotra",
+        "astrological_context": "Best on Fridays or during Diwali"
+      },
+      {
+        "pooja_name": "Ashta Lakshmi Pooja",
+        "problem_addressed": "Wealth, health, and family prosperity",
+        "benefits": ["Grants all forms of prosperity", "Removes obstacles to growth"],
+        "procedure_summary": "Worship all eight forms of Lakshmi with flowers, fruits, and chanting respective stotras.",
+        "required_samagri": ["Flowers", "Fruits", "Ghee lamps", "Incense", "Coins"],
+        "associated_deity": "Goddess Lakshmi (Ashta forms)",
+        "scriptural_reference": "Lakshmi Tantra",
+        "astrological_context": "Diwali, Fridays, new ventures"
+      },
+      {
+        "pooja_name": "Kubera Pooja",
+        "problem_addressed": "Financial blockage, business losses",
+        "benefits": ["Attracts wealth", "Removes financial obstacles"],
+        "procedure_summary": "Offer prayers to Lord Kubera with flowers, incense, and chanting Kubera mantra.",
+        "required_samagri": ["Flowers", "Ghee lamp", "Incense", "Coins", "Fruits"],
+        "associated_deity": "Lord Kubera",
+        "scriptural_reference": "Skanda Purana",
+        "astrological_context": "Performed on Thursday or during new ventures"
+      },
+      {
+        "pooja_name": "Sri Sukta Homam",
+        "problem_addressed": "Financial stability, material abundance",
+        "benefits": ["Brings wealth", "Ensures prosperity", "Spiritual blessings for abundance"],
+        "procedure_summary": "Recite Sri Sukta hymns while performing homam with ghee, flowers, and incense.",
+        "required_samagri": ["Ghee", "Flowers", "Incense", "Fruits", "Rice"],
+        "associated_deity": "Goddess Lakshmi",
+        "scriptural_reference": "Rigveda, Sukta",
+        "astrological_context": "Friday or full moon days"
+      }
+    ]
+  },
+  {
+    "category": "education & knowledge",
+    "poojas": [
+      {
+        "pooja_name": "Saraswati Homam",
+        "problem_addressed": "Academic challenges, learning difficulties, exams",
+        "benefits": ["Enhances wisdom", "Boosts learning and concentration", "Improves memory"],
+        "procedure_summary": "Offer prayers to Goddess Saraswati with white flowers, fruits, and recitation of Saraswati mantra.",
+        "required_samagri": ["White flowers", "Books", "Pen", "Water", "Fruits"],
+        "associated_deity": "Goddess Saraswati",
+        "scriptural_reference": "Saraswati Stotra, Skanda Purana",
+        "astrological_context": "Vasant Panchami, Monday or Thursday"
+      },
+      {
+        "pooja_name": "Vidya Ganapati Pooja",
+        "problem_addressed": "Learning difficulties, exams, skill acquisition",
+        "benefits": ["Removes obstacles in education", "Enhances focus and knowledge"],
+        "procedure_summary": "Perform Ganapati puja focusing on knowledge and learning with offerings of durva, flowers, and fruits.",
+        "required_samagri": ["Durva grass", "Flowers", "Ghee lamp", "Fruits"],
+        "associated_deity": "Lord Ganesha",
+        "scriptural_reference": "Ganapati Purana",
+        "astrological_context": "Sankashti Chaturthi or Ganesh Chaturthi"
+      }
+    ]
+  },
+  {
+    "category": "family & peace",
+    "poojas": [
+      {
+        "pooja_name": "Satyanarayana Pooja",
+        "problem_addressed": "Family well-being, peace, success in household",
+        "benefits": ["Ensures family harmony", "Brings prosperity", "Removes obstacles in family life"],
+        "procedure_summary": "Perform puja with offerings of fruits, flowers, and recitation of Satyanarayana Katha.",
+        "required_samagri": ["Fruits", "Flowers", "Ghee lamp", "Incense", "Holy water"],
+        "associated_deity": "Lord Satyanarayana (Vishnu)",
+        "scriptural_reference": "Skanda Purana",
+        "astrological_context": "Full moon days or Purnima"
+      },
+      {
+        "pooja_name": "Gruha Shanti Pooja",
+        "problem_addressed": "Domestic conflicts, peace in home",
+        "benefits": ["Brings peace", "Removes doshas in house", "Protects family members"],
+        "procedure_summary": "Perform homam with ghee, flowers, and chanting of mantras for domestic peace.",
+        "required_samagri": ["Ghee", "Flowers", "Incense", "Fruits", "Rice"],
+        "associated_deity": "Lord Vishnu & Goddess Lakshmi",
+        "scriptural_reference": "Skanda Purana",
+        "astrological_context": "Monday or Friday"
+      }
+    ]
+  },
+  {
+    "category": "graha dosha & astrology",
+    "poojas": [
+      {
+        "pooja_name": "Navagraha Homam",
+        "problem_addressed": "Planetary afflictions affecting career, health, and relationships",
+        "benefits": ["Balances planetary influences", "Reduces malefic effects"],
+        "procedure_summary": "Perform homam offering ghee, flowers, and chanting Navagraha mantras for each planet.",
+        "required_samagri": ["Ghee", "Flowers", "Rice", "Incense", "Fruits"],
+        "associated_deity": "Nine Planets (Navagrahas)",
+        "scriptural_reference": "Brihat Parashara Hora Shastra",
+        "astrological_context": "Day specific to each planet"
+      },
+      {
+        "pooja_name": "Rahu Ketu Shanti Pooja",
+        "problem_addressed": "Rahu/Ketu dosha causing delays or obstacles",
+        "benefits": ["Reduces malefic effects of Rahu/Ketu", "Brings stability and peace"],
+        "procedure_summary": "Offer prayers and perform homam with milk, flowers, and chanting Rahu/Ketu mantras.",
+        "required_samagri": ["Milk", "Flowers", "Ghee lamp", "Incense"],
+        "associated_deity": "Rahu and Ketu",
+        "scriptural_reference": "Brihat Parashara Hora Shastra",
+        "astrological_context": "During Rahu/Ketu affected periods"
+      }
+    ]
+  },
+  {
+    "category": "child & special purpose",
+    "poojas": [
+      {
+        "pooja_name": "Santana Gopala Homam",
+        "problem_addressed": "Childbirth, fertility, and child’s health",
+        "benefits": ["Blessings for fertility", "Healthy child", "Protection from negative influences"],
+        "procedure_summary": "Offer prayers to Lord Krishna in child form with milk, flowers, and recitation of Santana Gopala mantras.",
+        "required_samagri": ["Milk", "Flowers", "Ghee lamp", "Fruits"],
+        "associated_deity": "Lord Krishna",
+        "scriptural_reference": "Skanda Purana",
+        "astrological_context": "Best performed on Thursdays or specific nakshatra days"
+      },
+      {
+        "pooja_name": "Putra Kameshti Yagna",
+        "problem_addressed": "Desire for a child",
+        "benefits": ["Blessings for a child", "Ensures health and longevity for child"],
+        "procedure_summary": "Perform yagna with offerings of ghee, grains, and chanting of Vedic mantras.",
+        "required_samagri": ["Ghee", "Rice", "Flowers", "Milk"],
+        "associated_deity": "Lord Vishnu",
+        "scriptural_reference": "Brihadaranyaka Upanishad",
+        "astrological_context": "Auspicious day based on family horoscope"
+      }
+    ]
+  }
+]
